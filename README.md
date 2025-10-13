@@ -2,15 +2,15 @@
 
 ## Project info
 
-**URL**: https://lovable.dev/projects/b573d99e-2f79-43d9-85a0-2bbcb28e3e8d
+**URL**: (https://baster-wender-cto0d4s5p-dhurwaravishankars-projects.vercel.app/)
 
 ## How can I edit this code?
 
 There are several ways of editing your application.
 
-**Use Lovable**
+**Use **
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/b573d99e-2f79-43d9-85a0-2bbcb28e3e8d) and start prompting.
+Simply visit the (https://baster-wender-cto0d4s5p-dhurwaravishankars-projects.vercel.app/) and start prompting.
 
 Changes made via Lovable will be committed automatically to this repo.
 
